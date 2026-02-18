@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-02-17T23:31:40.277Z",
+  "overallRating": "GREEN",
+  "summary": "No findings. Security posture is GREEN across all domains.",
+  "domainResults": [
+    {
+      "domainId": "iam",
+      "domainName": "Identity & Access Management",
+      "score": "GREEN",
+      "findings": [],
+      "remediationSummary": []
+    },
+    {
+      "domainId": "infrastructure",
+      "domainName": "Infrastructure & Cloud Configuration",
+      "score": "GREEN",
+      "findings": [],
+      "remediationSummary": []
+    },
+    {
+      "domainId": "application",
+      "domainName": "Application & Code Security",
+      "score": "GREEN",
+      "findings": [],
+      "remediationSummary": []
+    },
+    {
+      "domainId": "data-protection",
+      "domainName": "Data Protection & Encryption",
+      "score": "GREEN",
+      "findings": [],
+      "remediationSummary": []
+    },
+    {
+      "domainId": "operational-readiness",
+      "domainName": "Operational Readiness",
+      "score": "GREEN",
+      "findings": [],
+      "remediationSummary": []
+    }
+  ]
+}
